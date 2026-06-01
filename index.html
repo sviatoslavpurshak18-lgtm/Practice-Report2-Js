@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AppCraft — Створення мобільних додатків</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="#" class="header__logo">App<span>Craft</span></a>
+        <nav class="header__nav" aria-label="Головна навігація">
+          <ul class="header__nav-list">
+            <li><a class="header__nav-link" href="#services">Послуги</a></li>
+            <li><a class="header__nav-link" href="#process">Процес</a></li>
+            <li><a class="header__nav-link" href="#portfolio">Портфоліо</a></li>
+            <li><a class="header__nav-link" href="#reviews">Відгуки</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__theme-btn" id="themeToggle" aria-label="Змінити тему">🌙</button>
+          <button class="btn btn--primary" id="openModal">Зв'язатися</button>
+          <button class="header__burger" id="burgerBtn" aria-label="Відкрити меню">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Мобільна навігація">
+    <ul class="mobile-menu__nav-list">
+      <li><a class="mobile-menu__nav-link" href="#services">Послуги</a></li>
+      <li><a class="mobile-menu__nav-link" href="#process">Процес</a></li>
+      <li><a class="mobile-menu__nav-link" href="#portfolio">Портфоліо</a></li>
+      <li><a class="mobile-menu__nav-link" href="#reviews">Відгуки</a></li>
+      <li>
+        <button class="btn btn--primary" id="openModalMobile"
+          style="width:100%;justify-content:center;margin-top:1rem;">
+          Зв'язатися
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <span class="hero__tag anim">🚀 Мобільна розробка</span>
+          <h1 class="hero__title anim">Додатки,<br/>що <span>змінюють</span><br/>правила гри</h1>
+          <p class="hero__desc anim">
+            Створюємо iOS та Android додатки для бізнесу — від ідеї до публікації
+            в App Store та Google Play.
+          </p>
+          <div class="hero__actions anim">
+            <button class="btn btn--primary" id="openModalHero">Розпочати проєкт</button>
+            <a class="btn btn--outline" href="#portfolio">Переглянути роботи</a>
+          </div>
+        </div>
+        <div class="hero__visual anim anim--right">
+          <div class="hero__phone">
+            <div class="hero__phone-screen">
+              <div class="hero__phone-bar hero__phone-bar--accent"></div>
+              <div class="hero__phone-bar" style="width:40%"></div>
+              <div class="hero__phone-card"></div>
+              <div class="hero__phone-card"></div>
+              <div class="hero__phone-bar" style="width:70%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item anim">
+          <div class="stat-item__value">120+</div>
+          <div class="stat-item__label">Проєктів завершено</div>
+        </div>
+        <div class="stat-item anim">
+          <div class="stat-item__value">8+</div>
+          <div class="stat-item__label">Років досвіду</div>
+        </div>
+        <div class="stat-item anim">
+          <div class="stat-item__value">97%</div>
+          <div class="stat-item__label">Задоволених клієнтів</div>
+        </div>
+        <div class="stat-item anim">
+          <div class="stat-item__value">40+</div>
+          <div class="stat-item__label">Технологій</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="services section" id="services">
+    <div class="container">
+      <h2 class="section__title anim">Наші послуги</h2>
+      <p class="section__subtitle anim">
+        Повний цикл розробки мобільних додатків — від дизайну до підтримки після релізу.
+      </p>
+      <div class="services__grid" id="servicesGrid">
+
+        <article class="service-card anim" data-accordion>
+          <button class="service-card__head" aria-expanded="false">
+            <div class="service-card__icon">🍎</div>
+            <h3 class="service-card__title">iOS Розробка</h3>
+            <span class="service-card__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="service-card__body">
+            <p class="service-card__desc">
+              Нативні додатки на Swift та SwiftUI для iPhone та iPad з плавною анімацією та чудовим UX.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card anim" data-accordion>
+          <button class="service-card__head" aria-expanded="false">
+            <div class="service-card__icon">🤖</div>
+            <h3 class="service-card__title">Android Розробка</h3>
+            <span class="service-card__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="service-card__body">
+            <p class="service-card__desc">
+              Kotlin та Jetpack Compose для сучасних Android-додатків з підтримкою Material You.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card anim" data-accordion>
+          <button class="service-card__head" aria-expanded="false">
+            <div class="service-card__icon">⚡</div>
+            <h3 class="service-card__title">Кросплатформа</h3>
+            <span class="service-card__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="service-card__body">
+            <p class="service-card__desc">
+              React Native та Flutter для єдиної кодової бази на iOS та Android з нативною продуктивністю.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card anim" data-accordion>
+          <button class="service-card__head" aria-expanded="false">
+            <div class="service-card__icon">🎨</div>
+            <h3 class="service-card__title">UI/UX Дизайн</h3>
+            <span class="service-card__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="service-card__body">
+            <p class="service-card__desc">
+              Прототипування, Figma, user research та тестування зручності — до початку розробки.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card anim" data-accordion>
+          <button class="service-card__head" aria-expanded="false">
+            <div class="service-card__icon">🔧</div>
+            <h3 class="service-card__title">Backend & API</h3>
+            <span class="service-card__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="service-card__body">
+            <p class="service-card__desc">
+              Node.js, Python, Firebase — надійна серверна частина, REST API та real-time синхронізація.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card anim" data-accordion>
+          <button class="service-card__head" aria-expanded="false">
+            <div class="service-card__icon">📊</div>
+            <h3 class="service-card__title">Аналітика & ASO</h3>
+            <span class="service-card__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="service-card__body">
+            <p class="service-card__desc">
+              Оптимізація в магазинах, аналітика поведінки, A/B тести та монетизація.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <section class="process section" id="process" style="background:var(--clr-surface)">
+    <div class="container">
+      <h2 class="section__title anim">Як ми працюємо</h2>
+      <p class="section__subtitle anim">
+        Чіткий процес без сюрпризів — ви завжди знаєте, на якому етапі знаходиться проєкт.
+      </p>
+      <div class="process__steps">
+        <div class="process-step anim">
+          <div class="process-step__num">01</div>
+          <h4 class="process-step__title">Discovery</h4>
+          <p class="process-step__desc">Аналіз вимог, аудиторії та конкурентів. Формуємо технічне завдання.</p>
+        </div>
+        <div class="process-step anim">
+          <div class="process-step__num">02</div>
+          <h4 class="process-step__title">Дизайн</h4>
+          <p class="process-step__desc">Wireframes, прототипи та UI-кіт в Figma. Погодження з клієнтом.</p>
+        </div>
+        <div class="process-step anim">
+          <div class="process-step__num">03</div>
+          <h4 class="process-step__title">Розробка</h4>
+          <p class="process-step__desc">Agile-спринти, code review, CI/CD pipeline та регулярні демо.</p>
+        </div>
+        <div class="process-step anim">
+          <div class="process-step__num">04</div>
+          <h4 class="process-step__title">Реліз</h4>
+          <p class="process-step__desc">Публікація в App Store / Google Play, моніторинг та підтримка.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <h2 class="section__title anim">Портфоліо</h2>
+      <p class="section__subtitle anim">Вибрані проєкти з різних галузей.</p>
+      <div class="portfolio__grid" id="portfolioGrid">
+
+        <article class="portfolio-item anim" data-accordion>
+          <button class="portfolio-item__head" aria-expanded="false">
+            <div class="portfolio-item__bg">
+              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80&auto=format&fit=crop" alt="FitTrack Pro" />
+            </div>
+            <div class="portfolio-item__info">
+              <h4 class="portfolio-item__title">FitTrack Pro</h4>
+              <span class="portfolio-item__tag">iOS • Android • Health</span>
+            </div>
+            <span class="portfolio-item__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="portfolio-item__body">
+            <p class="portfolio-item__desc">
+              Трекер тренувань з персоналізованими планами, інтеграцією HealthKit та соціальними функціями.
+            </p>
+          </div>
+        </article>
+
+        <article class="portfolio-item anim" data-accordion>
+          <button class="portfolio-item__head" aria-expanded="false">
+            <div class="portfolio-item__bg">
+              <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80&auto=format&fit=crop" alt="ShopEase" />
+            </div>
+            <div class="portfolio-item__info">
+              <h4 class="portfolio-item__title">ShopEase</h4>
+              <span class="portfolio-item__tag">Flutter • E-commerce</span>
+            </div>
+            <span class="portfolio-item__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="portfolio-item__body">
+            <p class="portfolio-item__desc">
+              Мобільний маркетплейс з AR-примірюванням, розумним пошуком та системою лояльності.
+            </p>
+          </div>
+        </article>
+
+        <article class="portfolio-item anim" data-accordion>
+          <button class="portfolio-item__head" aria-expanded="false">
+            <div class="portfolio-item__bg">
+              <img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=600&q=80&auto=format&fit=crop" alt="ChatNow" />
+            </div>
+            <div class="portfolio-item__info">
+              <h4 class="portfolio-item__title">ChatNow</h4>
+              <span class="portfolio-item__tag">React Native • Messaging</span>
+            </div>
+            <span class="portfolio-item__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="portfolio-item__body">
+            <p class="portfolio-item__desc">
+              Месенджер з end-to-end шифруванням, відеодзвінками та каналами для бізнесу.
+            </p>
+          </div>
+        </article>
+
+        <article class="portfolio-item anim" data-accordion>
+          <button class="portfolio-item__head" aria-expanded="false">
+            <div class="portfolio-item__bg">
+              <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&q=80&auto=format&fit=crop" alt="RideCity" />
+            </div>
+            <div class="portfolio-item__info">
+              <h4 class="portfolio-item__title">RideCity</h4>
+              <span class="portfolio-item__tag">Android • Maps</span>
+            </div>
+            <span class="portfolio-item__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="portfolio-item__body">
+            <p class="portfolio-item__desc">
+              Агрегатор таксі з real-time картою, порівнянням цін та програмою накопичення балів.
+            </p>
+          </div>
+        </article>
+
+        <article class="portfolio-item anim" data-accordion>
+          <button class="portfolio-item__head" aria-expanded="false">
+            <div class="portfolio-item__bg">
+              <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80&auto=format&fit=crop" alt="FinFlow" />
+            </div>
+            <div class="portfolio-item__info">
+              <h4 class="portfolio-item__title">FinFlow</h4>
+              <span class="portfolio-item__tag">iOS • Fintech</span>
+            </div>
+            <span class="portfolio-item__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="portfolio-item__body">
+            <p class="portfolio-item__desc">
+              Особистий фінансовий менеджер з аналітикою витрат, бюджетуванням та Face ID.
+            </p>
+          </div>
+        </article>
+
+        <article class="portfolio-item anim" data-accordion>
+          <button class="portfolio-item__head" aria-expanded="false">
+            <div class="portfolio-item__bg">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80&auto=format&fit=crop" alt="LearnUp" />
+            </div>
+            <div class="portfolio-item__info">
+              <h4 class="portfolio-item__title">LearnUp</h4>
+              <span class="portfolio-item__tag">Flutter • EdTech</span>
+            </div>
+            <span class="portfolio-item__chevron" aria-hidden="true">›</span>
+          </button>
+          <div class="portfolio-item__body">
+            <p class="portfolio-item__desc">
+              Платформа мікронавчання з гейміфікацією, офлайн-режимом та адаптивним контентом.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <h2 class="section__title anim">Що кажуть клієнти</h2>
+      <p class="section__subtitle anim">Понад 120 завершених проєктів і тисячі задоволених користувачів.</p>
+      <div class="swiper reviews__slider anim">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                Команда AppCraft перевершила всі очікування. Додаток здали вчасно, якість коду відмінна,
+                а підтримка після релізу — на найвищому рівні.
+              </p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">АМ</div>
+                <div>
+                  <p class="review-card__name">Андрій Мельник</p>
+                  <p class="review-card__company">CEO, TechStart UA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                Розробили для нас кросплатформений додаток за 3 місяці.
+                Дизайн чистий, функціонал продуманий. Рекомендую без вагань.
+              </p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">ОС</div>
+                <div>
+                  <p class="review-card__name">Олена Сидоренко</p>
+                  <p class="review-card__company">Founder, EduApp</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                Чудова комунікація протягом всього процесу. Ми завжди знали статус проєкту.
+                Кінцевий результат перевершив наші очікування щодо UX.
+              </p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">ВК</div>
+                <div>
+                  <p class="review-card__name">Василь Коваль</p>
+                  <p class="review-card__company">CPO, FinTech Solutions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">
+                Наш e-commerce додаток виріс по конверсії на 40% після редизайну від AppCraft.
+                Інвестиція повністю виправдала себе.
+              </p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">НП</div>
+                <div>
+                  <p class="review-card__name">Наталія Павленко</p>
+                  <p class="review-card__company">Marketing Dir, RetailUA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+  <section class="cta">
+    <div class="container">
+      <h2 class="cta__title anim">Готові розпочати?</h2>
+      <p class="cta__desc anim">
+        Залиште заявку — відповімо протягом 2 годин і обговоримо ваш проєкт безкоштовно.
+      </p>
+      <div class="cta__buttons anim">
+        <button class="btn btn--primary" id="openModalCta">Безкоштовна консультація</button>
+        <a class="btn btn--outline" href="tel:+380441234567">📞 +38 044 123 45 67</a>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">App<span>Craft</span></div>
+          <p class="footer__brand-desc">Створюємо мобільні додатки, які люди полюбляють використовувати.</p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Послуги</p>
+          <ul class="footer__col-list">
+            <li><a class="footer__col-link" href="#services">iOS Розробка</a></li>
+            <li><a class="footer__col-link" href="#services">Android</a></li>
+            <li><a class="footer__col-link" href="#services">Flutter</a></li>
+            <li><a class="footer__col-link" href="#services">UI/UX Дизайн</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Компанія</p>
+          <ul class="footer__col-list">
+            <li><a class="footer__col-link" href="#">Про нас</a></li>
+            <li><a class="footer__col-link" href="#portfolio">Портфоліо</a></li>
+            <li><a class="footer__col-link" href="#">Блог</a></li>
+            <li><a class="footer__col-link" href="#">Кар'єра</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Контакти</p>
+          <ul class="footer__col-list">
+            <li><a class="footer__col-link" href="mailto:hello@appcraft.ua">hello@appcraft.ua</a></li>
+            <li><a class="footer__col-link" href="tel:+380441234567">+38 044 123 45 67</a></li>
+            <li><a class="footer__col-link" href="#">Київ, Україна</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 AppCraft. Всі права захищено.</span>
+        <span><a href="#" style="color:var(--clr-accent)">Політика конфіденційності</a></span>
+      </div>
+    </div>
+  </footer>
+  <div class="cookie-bar" id="cookieBar">
+    <p class="cookie-bar__text">
+      Ми використовуємо cookies для покращення роботи сайту. <a href="#">Детальніше</a>
+    </p>
+    <div class="cookie-bar__actions">
+      <button class="btn btn--outline" id="cookieDecline" style="font-size:.75rem;padding:.4rem .9rem">Відхилити</button>
+      <button class="btn btn--primary"  id="cookieAccept" style="font-size:.75rem;padding:.4rem .9rem">Прийняти</button>
+    </div>
+  </div>
+  <button class="go-top" id="goTop" aria-label="Вгору">↑</button>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__box">
+      <button class="modal__close" id="modalClose" aria-label="Закрити">✕</button>
+      <div id="modalFormWrap">
+        <h2 class="modal__title" id="modalTitle">Розпочнімо 🚀</h2>
+        <p class="modal__subtitle">Залиште контакти — зв'яжемося з вами найближчим часом.</p>
+        <form class="modal-form" id="contactForm" novalidate>
+          <div class="modal-form__group">
+            <label class="modal-form__label" for="fieldName">Ім'я</label>
+            <input class="modal-form__input" id="fieldName" type="text"
+              placeholder="Як вас звати?" autocomplete="name" />
+            <span class="modal-form__error" id="errName">Вкажіть ваше ім'я</span>
+          </div>
+          <div class="modal-form__group">
+            <label class="modal-form__label" for="fieldEmail">Email</label>
+            <input class="modal-form__input" id="fieldEmail" type="email"
+              placeholder="your@email.com" autocomplete="email" />
+            <span class="modal-form__error" id="errEmail">Введіть коректний email</span>
+          </div>
+          <div class="modal-form__group">
+            <label class="modal-form__label" for="fieldMessage">Опис проєкту</label>
+            <textarea class="modal-form__input" id="fieldMessage" rows="3"
+              placeholder="Коротко про ваш проєкт..." style="resize:vertical"></textarea>
+          </div>
+          <button class="modal-form__submit" type="submit">Надіслати заявку</button>
+        </form>
+      </div>
+      <div class="modal-form__success" id="formSuccess">
+        <div class="modal-form__success-icon">✅</div>
+        <h3 class="modal-form__success-title">Заявку отримано!</h3>
+        <p class="modal-form__success-text">Ми зв'яжемося з вами протягом 2 годин в робочий час.</p>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
